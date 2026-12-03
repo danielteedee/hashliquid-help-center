@@ -16,6 +16,10 @@
 * [Merchant Referral Guide](rewards/merchant-referral-guide.md)
 * [Notice: Temporary Pause of the New User Trading Campaign](rewards/campaign-pause.md "Campaign pause notice")
 
+## 🤝 Ambassadors
+
+* [HashLiquid Ambassador Programme](ambassadors/ambassador-programme.md "Ambassador Programme")
+
 ## 👤 Account
 
 * [How do I access HashLiquid?](getting-started/access-hashliquid.md "Access HashLiquid")

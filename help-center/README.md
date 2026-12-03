@@ -31,6 +31,11 @@ Welcome 👋 Find step-by-step guides for getting started, funding your account,
       <td><a href="rewards/trade-invite-and-earn.md">trade-invite-and-earn.md</a></td>
     </tr>
     <tr>
+      <td><strong>🤝 Ambassador Programme</strong></td>
+      <td>Bring your customers or your community to HashLiquid, and earn on every trader you bring.</td>
+      <td><a href="ambassadors/ambassador-programme.md">ambassador-programme.md</a></td>
+    </tr>
+    <tr>
       <td><strong>👤 Account</strong></td>
       <td>Sign in, verify your identity, add a Payment Method, and keep your account safe.</td>
       <td><a href="getting-started/access-hashliquid.md">access-hashliquid.md</a></td>

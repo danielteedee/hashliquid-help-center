@@ -143,3 +143,4 @@ For questions about trading, referrals, or rewards, contact [Customer Support](h
 * [Trade, Invite and Earn](trade-invite-and-earn.md)
 * [User Rewards Guide](user-rewards-guide.md)
 * [How do I apply to become a HashLiquid Merchant?](../merchants/become-a-merchant.md)
+* [HashLiquid Ambassador Programme](../ambassadors/ambassador-programme.md)

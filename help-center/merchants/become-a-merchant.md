@@ -99,4 +99,5 @@ Submission does not guarantee approval. After the review, HashLiquid will contac
 * [How do I complete identity verification on HashLiquid?](../getting-started/identity-verification.md)
 * [How do I add, edit, or remove a Payment Method?](../getting-started/payment-methods.md)
 * [Merchant badges](merchant-badges.md)
+* [HashLiquid Ambassador Programme](../ambassadors/ambassador-programme.md)
 * [Merchant Referral Guide](../rewards/merchant-referral-guide.md)
